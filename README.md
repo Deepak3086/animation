@@ -29,8 +29,8 @@ Step 7: Save and run the application.
 
 Program to display animation operation”.
 ```
-Developed by: GURUPARAN G
-Registeration Number : 212224220030
+Developed by: DEEPAK J G
+Registeration Number : 212224220019
 
 ```
 
